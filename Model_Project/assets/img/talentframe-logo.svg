@@ -1,0 +1,32 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="goldGradient" x1="123" y1="120" x2="389" y2="394" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8E39D"/>
+      <stop offset="0.5" stop-color="#D4AF37"/>
+      <stop offset="1" stop-color="#B58D1A"/>
+    </linearGradient>
+    <radialGradient id="flare" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(334 172) rotate(90) scale(28)">
+      <stop stop-color="#FFF9E0"/>
+      <stop offset="0.35" stop-color="#F8E39D" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#F8E39D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="18" y="18" width="476" height="476" rx="82" fill="#081A2F"/>
+
+  <path d="M102 139V95H156" stroke="url(#goldGradient)" stroke-width="8" stroke-linecap="square"/>
+  <path d="M356 95H410V139" stroke="url(#goldGradient)" stroke-width="8" stroke-linecap="square"/>
+  <path d="M102 373V417H156" stroke="url(#goldGradient)" stroke-width="8" stroke-linecap="square"/>
+  <path d="M356 417H410V373" stroke="url(#goldGradient)" stroke-width="8" stroke-linecap="square"/>
+
+  <path d="M150 194C213 110 339 109 377 186C401 234 392 309 337 355" stroke="url(#goldGradient)" stroke-width="8" stroke-linecap="round"/>
+
+  <text x="146" y="315" fill="url(#goldGradient)" font-family="Times New Roman, Georgia, serif" font-size="210" font-weight="700" letter-spacing="-10">T</text>
+  <text x="222" y="374" fill="url(#goldGradient)" font-family="Times New Roman, Georgia, serif" font-size="178" font-weight="700" letter-spacing="-8">F</text>
+
+  <circle cx="334" cy="172" r="28" fill="url(#flare)"/>
+  <path d="M334 145V199" stroke="#FFF7DB" stroke-width="4" stroke-linecap="round"/>
+  <path d="M307 172H361" stroke="#FFF7DB" stroke-width="4" stroke-linecap="round"/>
+  <path d="M315 153L353 191" stroke="#FFF7DB" stroke-width="3" stroke-linecap="round"/>
+  <path d="M353 153L315 191" stroke="#FFF7DB" stroke-width="3" stroke-linecap="round"/>
+</svg>
